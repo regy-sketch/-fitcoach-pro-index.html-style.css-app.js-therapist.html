@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Therapist - FitCoach Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .therapist-profile {
+            background: white;
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .therapist-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #FF6B6B, #4ECDC4);
+            margin: 0 auto 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+        }
+
+        .therapist-info h2 {
+            color: #2C3E50;
+            margin-bottom: 0.5rem;
+        }
+
+        .therapist-title {
+            color: #FF6B6B;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .therapist-bio {
+            color: #666;
+            line-height: 1.8;
+            margin: 1.5rem 0;
+            text-align: justify;
+        }
+
+        .expertise-list {
+            list-style: none;
+            margin: 2rem 0;
+            text-align: left;
+            display: inline-block;
+        }
+
+        .expertise-list li {
+            padding: 0.5rem 0;
+            color: #333;
+        }
+
+        .expertise-list li:before {
+            content: "✓ ";
+            color: #4ECDC4;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        .booking-section {
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+            color: white;
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .booking-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: #2C3E50;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #ECF0F1;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #FF6B6B;
+            box-shadow: 0 0 5px rgba(255, 107, 107, 0.2);
+        }
+
+        .book-button {
+            background-color: #FF6B6B;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .book-button:hover {
+            background-color: #2C3E50;
+            transform: translateY(-2px);
+        }
+
+        .testimonials {
+            margin: 3rem 0;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #FF6B6B;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .testimonial-text {
+            color: #666;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            color: #2C3E50;
+            font-weight: bold;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin: 2rem 0;
+            padding: 0.8rem 1.5rem;
+            background-color: #4ECDC4;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #2C3E50;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">FitCoach Pro</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#programs">Programs</a></li>
+                <li><a href="#">Therapist</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <a href="index.html" class="back-button">← Back to Home</a>
+
+        <section class="therapist-profile">
+            <div class="therapist-image">👨‍⚕️</div>
+            <div class="therapist-info">
+                <h2>Dr. Michael Chen</h2>
+                <p class="therapist-title">Licensed Fitness Therapist & Wellness Coach</p>
+                <p class="therapist-bio">
+                    With over 15 years of experience in sports medicine and fitness therapy, Dr. Michael Chen 
+                    specializes in helping clients achieve their fitness goals through personalized coaching and 
+                    evidence-based wellness strategies. He holds certifications in Exercise Physiology, Sports Nutrition, 
+                    and Mental Health Coaching.
+                </p>
+            </div>
+        </section>
+
+        <section class="therapist-profile">
+            <h3 style="color: #2C3E50; margin-bottom: 1rem;">Areas of Expertise</h3>
+            <ul class="expertise-list">
+                <li>Personalized Fitness Programming</li>
+                <li>Sports Injury Recovery & Prevention</li>
+                <li>Nutrition & Dietary Guidance</li>
+                <li>Mental Health & Wellness Coaching</li>
+                <li>Performance Optimization</li>
+                <li>Weight Management Programs</li>
+                <li>Chronic Condition Management</li>
+                <li>Lifestyle Transformation</li>
+            </ul>
+        </section>
+
+        <section class="booking-section">
+            <h2>Book a Session with Dr. Chen</h2>
+            <p>Transform your fitness journey with professional guidance tailored to your unique needs</p>
+            
+            <form class="booking-form" id="booking-form">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Preferred Time *</label>
+                    <select id="time" name="time" required>
+                        <option value="">Select a time</option>
+                        <option value="09:00">9:00 AM</option>
+                        <option value="10:00">10:00 AM</option>
+                        <option value="11:00">11:00 AM</option>
+                        <option value="14:00">2:00 PM</option>
+                        <option value="15:00">3:00 PM</option>
+                        <option value="16:00">4:00 PM</option>
+                        <option value="17:00">5:00 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="type">Session Type *</label>
+                    <select id="type" name="type" required>
+                        <option value="">Select session type</option>
+                        <option value="consultation">Initial Consultation (30 min)</option>
+                        <option value="fitness">Fitness Coaching (60 min)</option>
+                        <option value="nutrition">Nutrition Coaching (60 min)</option>
+                        <option value="combined">Combined Session (90 min)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="goals">Your Fitness Goals *</label>
+                    <textarea id="goals" name="goals" required placeholder="Describe your fitness goals and any specific concerns..."></textarea>
+                </div>
+
+                <button type="submit" class="book-button">Book Your Session</button>
+            </form>
+        </section>
+
+        <section class="testimonials">
+            <h2>Client Testimonials</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Dr. Chen completely transformed my fitness journey. His personalized approach and support 
+                        made me finally achieve my goals after years of trying!"
+                    </p>
+                    <p class="testimonial-author">- Sarah M.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "Professional, knowledgeable, and truly cares about his clients. The best investment I've made 
+                        in my health!"
+                    </p>
+                    <p class="testimonial-author">- James T.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "I've worked with many trainers, but Dr. Chen's holistic approach to fitness and wellness is 
+                        unmatched. Highly recommended!"
+                    </p>
+                    <p class="testimonial-author">- Emily R.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FitCoach Pro. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Booking form handler
+        document.getElementById('booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                date: document.getElementById('date').value,
+                time: document.getElementById('time').value,
+                type: document.getElementById('type').value,
+                goals: document.getElementById('goals').value
+            };
+
+            console.log('Booking submitted:', formData);
+            showNotification('Session booked successfully! Dr. Chen will contact you soon to confirm.', 'success');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
